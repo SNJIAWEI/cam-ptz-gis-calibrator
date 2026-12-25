@@ -4,8 +4,10 @@
 **让每一台高点球机，都升级为“看得清、定得准、能交互、可集成”的空间感知终端**
 
 ---
+<img width="2554" height="1212" alt="image" src="https://github.com/user-attachments/assets/295d5dfa-05a2-4d0b-b96d-0c27196d7c2c" />
 
-## 一、产品定位
+
+## 一、定位
 
 **瞰界 GeoSight** 是一套面向广域高点视频监控场景的**三维实景空间标定与业务赋能整体解决方案**。
 
