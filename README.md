@@ -1,4 +1,3 @@
-# cam-ptz-gis-calibrator
 
 # 瞰界 GeoSight · 高点云台实景空间标定与赋能平台
 
